@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+    <link rel="stylesheet" href="normalize.css">
+    <script src='main.js'></script>
+</head>
+<body>
+    <header  style="background: #2B3844;">
+        <div class="header container">
+        <h1 class="h1">Where in the world?</h1>
+        <div class="theme">
+            <div class="theme__icon"></div>
+            <div class="theme__type">Light Mode</div>
+        </div>
+        </div>
+    </header>
+    <main class="container main">
+
+        <div class="forms">
+        <form class="search">
+            <button type="submit" id="country-search">
+                <svg class="search__icon"  width="18" height="18" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <g id="search">
+                <path id="Shape" fill-rule="evenodd" clip-rule="evenodd" d="M12.5 11H11.7L11.4 10.7C12.4 9.6 13 8.1 13 6.5C13 2.9 10.1 0 6.5 0C2.9 0 0 2.9 0 6.5C0 10.1 2.9 13 6.5 13C8.1 13 9.6 12.4 10.7 11.4L11 11.7V12.5L16 17.5L17.5 16L12.5 11ZM6.5 11C4 11 2 9 2 6.5C2 4 4 2 6.5 2C9 2 11 4 11 6.5C11 9 9 11 6.5 11Z" />
+                </g>
+                </svg>
+            </button>  
+            <!-- ? -->
+            <input type="text" placeholder="Search for a country…" id="country-search">
+            
+        </form>
+
+        <form class="region-selection">
+            <select name="region" id="region-select" class="region-selection__style">
+                <option value="0" class="region-selection__region">Filter by Region</option>
+                <option value="africa" class="region-selection__region">Africa</option>
+                <option value="america" class="region-selection__region">America</option>
+                <option value="asia" class="region-selection__region">Asia</option>
+                <option value="europe" class="region-selection__region">Europe</option>
+                <option value="oceania" class="region-selection__region">Oceania</option>
+            </select>
+        </form>
+        </div>
+
+        <div class="cards">
+
+
+                <div class="countries-cards">
+                    <a href="coutry__germany.html" class="countries-cards__link"><img src="img//germany.png" alt="Germany" class="countries-cards__flag"></a>
+                    <div class="countries-cards__column">
+                        <h2 class="countries-cards__name">Germany</h2>
+                        <div class="countries-cards__info">
+                            <span class="countries-cards__title">Population:</span>
+                            <span class="countries-cards__subtitle">81.770.900</span>
+                        </div>
+
+                        <div class="countries-cards__info">
+                            <span class="countries-cards__title">Region:</span>
+                            <span class="countries-cards__subtitle">Europe</span>
+                        </div>
+
+                        <div class="countries-cards__info">
+                            <span class="countries-cards__title">Capital:</span>
+                            <span class="countries-cards__subtitle">Berlin</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="countries-cards">
+                        <a href="#" class="countries-cards__link"><img src="img/usa.png" alt="USA" class="countries-cards__flag"></a>
+                        <div class="countries-cards__column">
+                            <h2 class="countries-cards__name">United States of America</h2>
+                            <div class="countries-cards__info">
+                                <span class="countries-cards__title">Population:</span>
+                                <span class="countries-cards__subtitle">323,947,000</span>
+                            </div>
+
+                            <div class="countries-cards__info">
+                                <span class="countries-cards__title">Region:</span>
+                                <span class="countries-cards__subtitle">Americas</span>
+                            </div>
+
+                            <div class="countries-cards__info">
+                                <span class="countries-cards__title">Capital:</span>
+                                <span class="countries-cards__subtitle">Washington, D.C.</span>
+                            </div>
+                        </div>
+                </div>
+
+                    <div class="countries-cards">
+                    <a href="#" class="countries-cards__link"><img src="img/brazil.png" alt="Brazil" class="countries-cards__flag"></a>
+                    <div class="countries-cards__column">
+                        <h2 class="countries-cards__name">Brazil</h2>
+                        <div class="countries-cards__info">
+                            <span class="countries-cards__title">Population:</span>
+                            <span class="countries-cards__subtitle">206,135,893</span>
+                        </div>
+
+                        <div class="countries-cards__info">
+                            <span class="countries-cards__title">Region:</span>
+                            <span class="countries-cards__subtitle">Americas</span>
+                        </div>
+
+                        <div class="countries-cards__info">
+                            <span class="countries-cards__title">Capital:</span>
+                            <span class="countries-cards__subtitle">Brasília</span>
+                        </div>
+                    </div>
+                    </div>
+            
+                <div class="countries-cards">
+                <a href="#" class="countries-cards__link"><img src="img/iceland.png" alt="Iceland" class="countries-cards__flag"></a>
+                <div class="countries-cards__column">
+                    <h2 class="countries-cards__name">Iceland</h2>
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Population:</span>
+                        <span class="countries-cards__subtitle">334,300</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Region:</span>
+                        <span class="countries-cards__subtitle">Europe</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Capital:</span>
+                        <span class="countries-cards__subtitle">Reykjavík</span>
+                    </div>
+                </div>
+                </div>
+        </div>
+            
+         <div class="cards">
+                <div class="countries-cards">
+                <a href="#" class="countries-cards__link"><img src="img/afghanistan.png" alt="Afghanistan" class="countries-cards__flag"></a>
+                <div class="countries-cards__column">
+                    <h2 class="countries-cards__name">Afghanistan</h2>
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Population:</span>
+                        <span class="countries-cards__subtitle">27,657,145</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Region:</span>
+                        <span class="countries-cards__subtitle">Asia</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Capital:</span>
+                        <span class="countries-cards__subtitle">Kabul</span>
+                    </div>
+                </div>
+                </div>
+
+                <div class="countries-cards">
+                <a href="#" class="countries-cards__link"><img src="img/aland_islands.png" alt="Åland Islands" class="countries-cards__flag"></a>
+                <div class="countries-cards__column">
+                    <h2 class="countries-cards__name">Åland Islands</h2>
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Population:</span>
+                        <span class="countries-cards__subtitle">28,875</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Region:</span>
+                        <span class="countries-cards__subtitle">Europe</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Capital:</span>
+                        <span class="countries-cards__subtitle">Mariehamn</span>
+                    </div>
+                </div>
+            </div>
+
+                <div class="countries-cards">
+                <a href="#" class="countries-cards__link"><img src="img/albania.png" alt="Albania" class="countries-cards__flag"></a>
+                <div class="countries-cards__column">
+                    <h2 class="countries-cards__name">Albania</h2>
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Population:</span>
+                        <span class="countries-cards__subtitle">2,886,026</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Region:</span>
+                        <span class="countries-cards__subtitle">Europe</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Capital:</span>
+                        <span class="countries-cards__subtitle">Tirana</span>
+                    </div>
+                </div>
+            </div>
+
+                <div class="countries-cards">
+                <a href="#" class="countries-cards__link"><img src="img/algeria.png" alt="Algeria" class="countries-cards__flag"></a>
+                <div class="countries-cards__column">
+                    <h2 class="countries-cards__name">Algeria</h2>
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Population:</span>
+                        <span class="countries-cards__subtitle">40,400,000</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Region:</span>
+                        <span class="countries-cards__subtitle">Africa</span>
+                    </div>
+
+                    <div class="countries-cards__info">
+                        <span class="countries-cards__title">Capital:</span>
+                        <span class="countries-cards__subtitle">Algiers</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+    </main>
+</body>
+</html>
